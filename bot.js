@@ -87,9 +87,9 @@ function validateFunding() {
     const widgetMsg = document.getElementById("jitMessage");
     const widgetBtn = document.getElementById("jitActionBtn");
 
-    if (!inputBudget || inputBudget < 50) {
+    if (!inputBudget || inputBudget < 99) {
         widget.style.display = "none";
-        saveBtn.disabled = true; // Lock bot configuration if under $50 minimum
+        saveBtn.disabled = true; // Lock bot configuration if under $99 minimum
         return;
     }
 
